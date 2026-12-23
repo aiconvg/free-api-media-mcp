@@ -1,0 +1,9 @@
+{
+  "form": "verify 配置 —— 静态检查 → 单测 → stdio/http 冒烟（全部离线，mock 上游）",
+  "syntax": { "dirs": ["src", "test"], "exts": [".js", ".mjs", ".cjs"] },
+  "verify": [
+    { "name": "media-unit", "cmd": "node test/media.test.js", "env": { "LOG_LEVEL": "error" } },
+    { "name": "smoke:stdio", "cmd": "node test/smoke.stdio.js" },
+    { "name": "smoke:http", "cmd": "node test/smoke.http.js" }
+  ]
+}

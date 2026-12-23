@@ -1,0 +1,5 @@
+node_modules/
+.env
+verify-results/
+artifacts/
+npm-debug.log*
