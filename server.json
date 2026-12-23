@@ -1,18 +1,16 @@
 {
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.aiconvg/free-api-media",
+  "description": "Media MCP tools: audio convert/merge/extract and async video jobs (compress, trim, etc.).",
   "version": "0.1.0",
-  "description": "Free API media tools for MCP: audio conversion/merge, video-to-audio, and async video jobs (compress/trim/convert/gif/merge/resize/watermark/frames/speed/rotate/mosaic/filter/subtitle). Shares existing free-api account quota via Bearer token.",
-  "homepage": "https://www.free-api.aiconvg.xin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/aiconvg/free-api-media-mcp.git"
-  },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "free-api-media-mcp",
       "version": "0.1.0",
-      "transport": { "type": "stdio" }
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
